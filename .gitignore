@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.angular/
+.vite/
+.logs/
+
+*.log
+*.local
+
+.DS_Store
+Thumbs.db
