@@ -43,9 +43,3 @@ cd react-app && npm run build
 cd ../vue-app && npm run build
 cd ../angular-app && npm run build
 ```
-
-## Entrega
-
-Depois de subir este projeto para o GitHub, envie o link do repositorio para:
-
-arthur.abitante@ifc.edu.br
